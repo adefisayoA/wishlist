@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="1534299d281513107f44c9ddf99a1cd0" sys_domain="global" table="x_1234_wishlist_wish_item" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requester</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-20 17:12:10</sys_created_on>
+            <sys_id>a134299d281513107f44c9ddf99a1cd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-20 17:12:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-20 17:12:10</sys_created_on>
+            <sys_id>6534299d281513107f44c9ddf99a1cd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-20 17:12:10</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>quantity</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-20 17:12:10</sys_created_on>
+            <sys_id>2934299d281513107f44c9ddf99a1cd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-20 17:12:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_1234_wishlist_wish_item</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-20 17:12:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1534299d281513107f44c9ddf99a1cd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1234_wishlist_wish_item</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="WishList" source="x_1234_wishlist">92cf7381281113107f44c9ddf99a1c1b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="WishList">92cf7381281113107f44c9ddf99a1c1b</sys_scope>
+            <sys_update_name>sys_ui_section_1534299d281513107f44c9ddf99a1cd0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-20 17:12:09</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WishList">92cf7381281113107f44c9ddf99a1c1b</application>
+        <file_path/>
+        <instance_id>959dfd80c35d9750d0265873e401310d</instance_id>
+        <instance_name>nowlearning-nlinst04916873-7826k-0001</instance_name>
+        <name>sys_ui_section_1534299d281513107f44c9ddf99a1cd0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="1534299d281513107f44c9ddf99a1cd0" sys_domain="global" table="x_1234_wishlist_wish_item" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>requester</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-20 17:12:10</sys_created_on><sys_id>a134299d281513107f44c9ddf99a1cd9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-20 17:12:10</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-20 17:12:10</sys_created_on><sys_id>6534299d281513107f44c9ddf99a1cd9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-20 17:12:10</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>quantity</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-20 17:12:10</sys_created_on><sys_id>2934299d281513107f44c9ddf99a1cd9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1234_wishlist_wish_item" sys_domain="global" view="Default view">1534299d281513107f44c9ddf99a1cd0</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-20 17:12:10</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_1234_wishlist_wish_item</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-20 17:12:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1534299d281513107f44c9ddf99a1cd0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1234_wishlist_wish_item</sys_name><sys_overrides/><sys_package display_value="WishList" source="x_1234_wishlist">92cf7381281113107f44c9ddf99a1c1b</sys_package><sys_policy/><sys_scope display_value="WishList">92cf7381281113107f44c9ddf99a1c1b</sys_scope><sys_update_name>sys_ui_section_1534299d281513107f44c9ddf99a1cd0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-20 17:12:09</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1838694605</payload_hash>
+        <record_name>Wish Item</record_name>
+        <reverted_from/>
+        <source>1345901d281113107f44c9ddf99a1cc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-20 17:12:10</sys_created_on>
+        <sys_id>a534299d281513107f44c9ddf99a1cda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a294707f310000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-20 17:12:10</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>2134299d291513102c784615dbf818da</update_guid>
+        <update_guid_history>2134299d291513102c784615dbf818da:-1838694605</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-20 17:49:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>0c1b6bc75d6042569e0d3e8ac139b9d1</sys_id>
+        <sys_metadata>1534299d281513107f44c9ddf99a1cd0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="WishList" source="x_1234_wishlist">92cf7381281113107f44c9ddf99a1c1b</sys_package>
+        <sys_parent display_value="Wish Item">faeff381281113107f44c9ddf99a1cb0</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="WishList">92cf7381281113107f44c9ddf99a1c1b</sys_scope>
+        <sys_scope_delete display_value="">2a23e2a9253d4b46948db1fe0b4c2319</sys_scope_delete>
+        <sys_update_name>sys_ui_section_1534299d281513107f44c9ddf99a1cd0</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_1534299d281513107f44c9ddf99a1cd0">a534299d281513107f44c9ddf99a1cda</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-20 17:49:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
